@@ -9,10 +9,10 @@
   /* VINTAGE REDESIGN 新変数 */
   --color-base: #241F1C;
   --color-sub: #D2B48C;
-  --font-heading-en: 'Playfair Display', serif;
-  --font-body-en: 'Noto Sans JP', sans-serif;
-  --font-heading-ja: 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-  --font-body-ja: 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif;
+  --font-heading-en: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-body-en: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  --font-heading-ja: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  --font-body-ja: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
 
   /* 既存変数リマップ（ミッドナイトイエロー配色） */
   --color-bg: #241F1C;
@@ -29,10 +29,10 @@
   --color-accent-soft: rgba(253, 179, 0, 0.12);
 
   /* typography */
-  --font-display: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
-  --font-serif: 'Playfair Display', Georgia, serif;
-  --font-body: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-base: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-serif: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-body: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  --font-base: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
 
   --font-size-base: 16px;
   --line-height-base: 1.7;
@@ -545,8 +545,8 @@ body.nav-open .nav-toggle span:nth-child(3) {
 
 .hero-title {
   font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 900;
+  font-style: normal;
+  font-weight: 700;
   font-size: 3.8rem;
   line-height: 1.05;
   margin-bottom: var(--space-md);
@@ -1037,7 +1037,7 @@ nav a:hover {
 header h1 {
   font-family: var(--font-heading-en);
   font-size: clamp(2.5rem, 6vw, 5rem);
-  font-weight: 900;
+  font-weight: 700;
   color: var(--color-text);
   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
   letter-spacing: 0.02em;
@@ -1059,7 +1059,7 @@ hr {
 .price-highlight {
   font-family: var(--font-heading-en);
   font-size: 1.8em;
-  font-weight: 900;
+  font-weight: 700;
   color: var(--color-gold);
 }
 
@@ -1327,7 +1327,7 @@ hr {
 }
 
 .hero-cta-note {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 12px;
   color: rgba(255,255,255,0.7);
   letter-spacing: 0.05em;
@@ -1355,7 +1355,7 @@ hr {
   }
 
   .fixed-cta-note {
-    font-family: 'Noto Sans JP', sans-serif;
+    font-family: var(--font-body);
     font-size: 11px;
     color: rgba(255,255,255,0.55);
     text-align: center;
@@ -1428,7 +1428,7 @@ hr {
 }
 
 .faq-q {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 14px;
   font-weight: 700;
   padding: 18px 40px 18px 0;
@@ -1460,7 +1460,7 @@ hr {
 }
 
 .faq-a {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.85;
   padding: 0 16px 20px 0;
@@ -1526,7 +1526,7 @@ hr {
 }
 
 .gallery-body {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 14px;
   line-height: 1.9;
   opacity: 0.8;
@@ -1564,7 +1564,7 @@ hr {
 }
 
 .cta-mid-main {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -1573,7 +1573,7 @@ hr {
 }
 
 .cta-mid-sub {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.9;
   opacity: 0.7;
@@ -1589,7 +1589,7 @@ hr {
 
 /* ===== 予約補助テキスト（追加 2026-03）===== */
 .reserve-note {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 11px;
   color: rgba(255,255,255,0.55);
   letter-spacing: 0.04em;
@@ -1601,7 +1601,7 @@ hr {
 
 /* ===== SEOキーワードテキスト（追加 2025）===== */
 .section-keyword {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 11px;
   opacity: 0.4;
   letter-spacing: 0.04em;
@@ -1636,7 +1636,7 @@ hr {
 }
 
 .reason-num {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: var(--font-display);
   font-size: 72px;
   line-height: 1;
   margin-bottom: 12px;
@@ -1647,13 +1647,13 @@ hr {
 .reason-title {
   font-family: var(--font-serif);
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 12px;
   letter-spacing: 0.04em;
 }
 
 .reason-body {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: var(--font-body);
   font-size: 13px;
   line-height: 1.85;
   opacity: 0.75;
@@ -1718,8 +1718,8 @@ hr {
 
 .page-hero-title {
   font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 900;
+  font-style: normal;
+  font-weight: 700;
   font-size: 2.4rem;
   line-height: 1.25;
   margin: 0 0 var(--space-md);
@@ -2071,7 +2071,7 @@ hr {
 
 .happy-hour-title {
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 700;
   font-size: 1.6rem;
   color: var(--color-text);
