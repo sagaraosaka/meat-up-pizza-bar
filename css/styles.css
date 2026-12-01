@@ -39,8 +39,7 @@
 
   /* layout */
   --max-width: 960px;
-  --container-wide: 1440px;
-  --container: 1280px;
+  --content: 1280px;
   --container-text: 760px;
   --gutter: clamp(20px, 5vw, 96px);
   --space-xs: 0.5rem;
@@ -137,14 +136,9 @@ h4 {
 .hero-inner,
 .footer-inner {
   width: 100%;
-  max-width: var(--container);
+  max-width: calc(var(--content) + 2 * var(--gutter));
   margin: 0 auto;
   padding: 0 var(--gutter);
-}
-
-.hero-inner,
-.footer-inner {
-  max-width: var(--container-wide);
 }
 
 /* セクション共通の余白 */
@@ -251,8 +245,8 @@ section::before {
   top: 0;
   left: 0;
   right: 0;
-  /* 左右はヒーロー等の内容端と揃える（1440px超では中央寄せ）。100vwは使わない */
-  padding: 0.75rem max(var(--gutter), calc((100% - var(--container-wide)) / 2 + var(--gutter)));
+  /* 左右は各セクションの内容端（--content基準）と揃える。100vwは使わない */
+  padding: 0.75rem max(var(--gutter), calc((100% - var(--content)) / 2));
   z-index: 30;
 
   background: linear-gradient(
@@ -1480,7 +1474,7 @@ hr {
 /* ===== FAQセクション（追加 2026-03）===== */
 .faq-list {
   max-width: 680px;
-  margin: 0 auto;
+  margin: 0;
 }
 
 .faq-item {
@@ -2307,5 +2301,18 @@ hr {
   .drink-item {
     flex: 1 1 calc(25% - var(--space-md));
   }
+}
+/* GALLERY：見出しは --content 基準のまま、グリッドだけ最大1600px（画面幅-2*gutter以下）へ広げる */
+#gallery .section-inner {
+  max-width: calc(1600px + 2 * var(--gutter));
+}
+
+#gallery .section-inner > :not(.gallery-inner),
+#gallery .gallery-body {
+  margin-left: max(0px, calc((100% - var(--content)) / 2));
+}
+
+#gallery .gallery-body {
+  max-width: var(--content);
 }
 /* ===== /PC幅の最適化 ===== */
