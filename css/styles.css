@@ -9,7 +9,7 @@
   /* VINTAGE REDESIGN 新変数 */
   --color-base: #241F1C;
   --color-sub: #D2B48C;
-  --font-heading-en: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-heading-en: 'Oswald', 'Noto Sans JP', 'Arial Narrow', sans-serif;
   --font-body-en: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
   --font-heading-ja: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
   --font-body-ja: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
@@ -29,8 +29,8 @@
   --color-accent-soft: rgba(253, 179, 0, 0.12);
 
   /* typography */
-  --font-display: 'Oswald', 'Arial Narrow', sans-serif;
-  --font-serif: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-display: 'Oswald', 'Noto Sans JP', 'Arial Narrow', sans-serif;
+  --font-serif: 'Oswald', 'Noto Sans JP', 'Arial Narrow', sans-serif;
   --font-body: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
   --font-base: 'Noto Sans JP', -apple-system, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
 
