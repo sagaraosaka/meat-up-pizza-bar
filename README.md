@@ -1,6 +1,6 @@
-# Meat Up Wakayama Official Site
+# meatup Wakayama Official Site
 
-和歌山市本町のピザバー「Meat Up（ミートアップ）」の公式サイトです。  
+和歌山市本町のピザバー「meatup（ミートアップ）」の公式サイトです。  
 500円（税込550円）ピザ、ディナー営業、予約導線、店舗情報、アクセスを確認できる、トップ・パーティー（`/party/`）・結婚式二次会（`/wedding-after-party/`）の3ページ構成にしています。
 
 ## 公開URL
