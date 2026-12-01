@@ -1784,15 +1784,25 @@ hr {
   font-family: var(--font-serif);
   font-style: normal;
   font-weight: 700;
-  font-size: 2.4rem;
+  font-size: clamp(28px, 8.5vw, 38.4px);
   line-height: 1.25;
   margin: 0 0 var(--space-md);
   color: #ffffff;
   letter-spacing: -0.01em;
 }
 
+@media (max-width: 767.98px) {
+  /* スマホ：行ごとに折り返さない（改行は .br-sp で制御） */
+  .page-hero-title .hero-animate { white-space: nowrap; }
+}
+
 @media (min-width: 768px) {
   .page-hero-title { font-size: 3.2rem; }
+}
+
+/* スマホ専用の改行（768px以上では非表示） */
+@media (min-width: 768px) {
+  .br-sp { display: none; }
 }
 
 .page-hero-lead {
@@ -2315,4 +2325,25 @@ hr {
 #gallery .gallery-body {
   max-width: var(--content);
 }
+/* サブページ（/party/・/wedding-after-party/）のPC幅調整 */
+@media (min-width: 1024px) {
+  /* 当日までの流れ：左端は見出しに揃えたまま、本文幅に */
+  .flow-steps {
+    max-width: var(--container-text);
+  }
+
+  /* プラン・対応人数カード・CTA：1280pxまで伸びすぎないよう左寄せで上限を設ける */
+  .plan-grid,
+  .capacity-grid,
+  .cta-banner {
+    max-width: 1040px;
+  }
+
+  /* ACCESS（サブページ）：外観写真が横長に伸びすぎないように */
+  #access .section-inner > picture {
+    display: block;
+    max-width: var(--container-text);
+  }
+}
+
 /* ===== /PC幅の最適化 ===== */
