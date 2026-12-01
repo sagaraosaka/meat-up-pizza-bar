@@ -1784,15 +1784,25 @@ hr {
   font-family: var(--font-serif);
   font-style: normal;
   font-weight: 700;
-  font-size: 2.4rem;
+  font-size: clamp(28px, 8.5vw, 38.4px);
   line-height: 1.25;
   margin: 0 0 var(--space-md);
   color: #ffffff;
   letter-spacing: -0.01em;
 }
 
+@media (max-width: 767.98px) {
+  /* スマホ：行ごとに折り返さない（改行は .br-sp で制御） */
+  .page-hero-title .hero-animate { white-space: nowrap; }
+}
+
 @media (min-width: 768px) {
   .page-hero-title { font-size: 3.2rem; }
+}
+
+/* スマホ専用の改行（768px以上では非表示） */
+@media (min-width: 768px) {
+  .br-sp { display: none; }
 }
 
 .page-hero-lead {
