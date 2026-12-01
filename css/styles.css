@@ -2325,4 +2325,25 @@ hr {
 #gallery .gallery-body {
   max-width: var(--content);
 }
+/* サブページ（/party/・/wedding-after-party/）のPC幅調整 */
+@media (min-width: 1024px) {
+  /* 当日までの流れ：左端は見出しに揃えたまま、本文幅に */
+  .flow-steps {
+    max-width: var(--container-text);
+  }
+
+  /* プラン・対応人数カード・CTA：1280pxまで伸びすぎないよう左寄せで上限を設ける */
+  .plan-grid,
+  .capacity-grid,
+  .cta-banner {
+    max-width: 1040px;
+  }
+
+  /* ACCESS（サブページ）：外観写真が横長に伸びすぎないように */
+  #access .section-inner > picture {
+    display: block;
+    max-width: var(--container-text);
+  }
+}
+
 /* ===== /PC幅の最適化 ===== */
