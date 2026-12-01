@@ -39,6 +39,9 @@
 
   /* layout */
   --max-width: 960px;
+  --content: 1280px;
+  --container-text: 760px;
+  --gutter: clamp(20px, 5vw, 96px);
   --space-xs: 0.5rem;
   --space-sm: 1rem;
   --space-md: 1.5rem;
@@ -133,9 +136,9 @@ h4 {
 .hero-inner,
 .footer-inner {
   width: 100%;
-  max-width: var(--max-width);
+  max-width: calc(var(--content) + 2 * var(--gutter));
   margin: 0 auto;
-  padding: 0 var(--space-md);
+  padding: 0 var(--gutter);
 }
 
 /* セクション共通の余白 */
@@ -242,7 +245,8 @@ section::before {
   top: 0;
   left: 0;
   right: 0;
-  padding: 0.75rem var(--space-md);
+  /* 左右は各セクションの内容端（--content基準）と揃える。100vwは使わない */
+  padding: 0.75rem max(var(--gutter), calc((100% - var(--content)) / 2));
   z-index: 30;
 
   background: linear-gradient(
@@ -1470,7 +1474,7 @@ hr {
 /* ===== FAQセクション（追加 2026-03）===== */
 .faq-list {
   max-width: 680px;
-  margin: 0 auto;
+  margin: 0;
 }
 
 .faq-item {
@@ -1676,6 +1680,12 @@ hr {
 @media (min-width: 768px) {
   .reason-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .reason-grid {
+    max-width: none;
   }
 }
 
@@ -2197,3 +2207,112 @@ hr {
   }
 }
 /* ===== /prefers-reduced-motion ===== */
+
+/* ===== PC幅の最適化（追加 2026-12）===== */
+@media (min-width: 1024px) {
+  /* 本文が横に伸びすぎないように */
+  .section-lead,
+  .section-keyword,
+  .section-note {
+    max-width: var(--container-text);
+  }
+
+  /* MENU：2カラム */
+  .menu-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    max-width: none;
+  }
+
+  /* ABOUT：左に見出し、右に本文 */
+  #about .section-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 4rem;
+    align-items: start;
+  }
+
+  .about-body {
+    max-width: var(--container-text);
+  }
+
+  /* GALLERY：行の高さを可変に */
+  .gallery-grid {
+    grid-template-rows: repeat(3, clamp(120px, 12vw, 220px));
+  }
+
+  /* FAQ / SHOP INFO */
+  .faq-list,
+  .shop-info-list {
+    max-width: var(--container-text);
+  }
+
+  /* ACCESS：外観写真と地図を横並び */
+  .access-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+    align-items: stretch;
+  }
+
+  .access-media picture {
+    display: block;
+    position: relative;
+  }
+
+  .access-media .access-exterior-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    max-height: none;
+    margin-bottom: 0;
+  }
+
+  .access-media .map-wrapper {
+    margin-top: 0;
+  }
+
+  /* フッター：ロゴ左・情報右 */
+  .footer-inner {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: var(--space-lg);
+    align-items: center;
+    text-align: right;
+  }
+
+  .footer-logo-link {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    margin-bottom: 0;
+  }
+
+  .footer-copy,
+  footer small,
+  .footer-note {
+    grid-column: 2;
+  }
+}
+
+@media (min-width: 1200px) {
+  /* DRINK：4列 */
+  .drink-item {
+    flex: 1 1 calc(25% - var(--space-md));
+  }
+}
+/* GALLERY：見出しは --content 基準のまま、グリッドだけ最大1600px（画面幅-2*gutter以下）へ広げる */
+#gallery .section-inner {
+  max-width: calc(1600px + 2 * var(--gutter));
+}
+
+#gallery .section-inner > :not(.gallery-inner),
+#gallery .gallery-body {
+  margin-left: max(0px, calc((100% - var(--content)) / 2));
+}
+
+#gallery .gallery-body {
+  max-width: var(--content);
+}
+/* ===== /PC幅の最適化 ===== */
