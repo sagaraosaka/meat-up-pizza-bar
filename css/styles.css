@@ -470,10 +470,10 @@ body.nav-open .nav-toggle span:nth-child(3) {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url("../img/hero-bar-counter.jpg");
+  background-image: url("../img/hero-bar-counter-1600.jpg");
   background-image: image-set(
     url("../img/hero-bar-counter.webp") type("image/webp"),
-    url("../img/hero-bar-counter.jpg") type("image/jpeg")
+    url("../img/hero-bar-counter-1600.jpg") type("image/jpeg")
   );
   background-position: center center;
   background-size: cover;
