@@ -213,6 +213,10 @@ section::before {
 .section-lead {
   margin-bottom: var(--space-md);
   color: var(--color-muted);
+  font-family: var(--font-body-en);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
 }
 
 .section-note {
@@ -572,6 +576,14 @@ body.nav-open .nav-toggle span:nth-child(3) {
 .hero-title span {
   display: inline-block;
   white-space: nowrap;
+}
+
+.hero-title span.hero-eyebrow {
+  display: block;
+  width: fit-content;
+  white-space: normal;
+  line-height: var(--line-height-base);
+  text-shadow: none;
 }
 
 .hero-title .hero-price-line {
