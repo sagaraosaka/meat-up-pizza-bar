@@ -22,3 +22,6 @@ Thumbs.db
 # Editor settings
 .vscode/
 .idea/
+
+# Cloudflare Workers 配信用ビルド出力（scripts/build-dist.sh で生成）
+dist/
