@@ -1,0 +1,18 @@
+{
+  // Worker 名
+  "name": "meatupwakayama",
+  // 使用する Workers ランタイムの基準日
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    // 公開するファイルの置き場（scripts/build-dist.sh が生成する）
+    "directory": "./dist",
+    // /pizza と /pizza/ の揺れを自動で正規化（末尾スラッシュ付きに統一）
+    "html_handling": "auto-trailing-slash",
+    // 存在しないURLでは 404.html を返す
+    "not_found_handling": "404-page"
+  },
+  // *.workers.dev の公開URL。本番切り替え後に false にする
+  "workers_dev": true,
+  // プレビューURLは使わない
+  "preview_urls": false
+}
