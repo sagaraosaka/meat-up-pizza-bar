@@ -575,7 +575,8 @@ body.nav-open .nav-toggle span:nth-child(3) {
 
 .hero-title span {
   display: inline-block;
-  white-space: nowrap;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 .hero-title span.hero-eyebrow {
@@ -1804,8 +1805,8 @@ hr {
 }
 
 @media (max-width: 767.98px) {
-  /* スマホ：行ごとに折り返さない（改行は .br-sp で制御） */
-  .page-hero-title .hero-animate { white-space: nowrap; }
+  /* スマホ：言葉の途中で割らず、入りきらない時だけ折り返す（改行は .br-sp で制御） */
+  .page-hero-title .hero-animate { word-break: keep-all; overflow-wrap: anywhere; }
 }
 
 @media (min-width: 768px) {
@@ -2359,3 +2360,19 @@ hr {
 }
 
 /* ===== /PC幅の最適化 ===== */
+
+/* ===== 改行の調整（2026-12） ===== */
+body { line-break: strict; word-break: auto-phrase; }
+p, li, dd { text-wrap: pretty; }
+h1, h2, h3, h4, .section-lead, .section-subtitle, .reason-title, .scene-title, .cta-banner-title, .faq-q, .hero-party-banner, .btn-primary, .btn-secondary, .btn-tertiary { text-wrap: balance; }
+.nw { display: inline-block; word-break: keep-all; overflow-wrap: anywhere; }
+.link-own-line { display: inline-block; }
+.hero-party-banner { flex-wrap: wrap; row-gap: 0; }
+@media (max-width: 767.98px) {
+  .price-badge .price-item { display: block; }
+  .price-badge .price-sep { display: none; }
+  .gallery-grid picture:last-child:nth-child(even) { grid-column: 1 / -1; }
+}
+@media (max-width: 359.98px) {
+  .section-title { font-size: 3rem; }
+}
