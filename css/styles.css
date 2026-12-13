@@ -2372,3 +2372,7 @@ h1, h2, h3, h4, .section-lead, .section-subtitle, .reason-title, .scene-title, .
   .price-badge .price-sep { display: none; }
   .gallery-grid picture:last-child:nth-child(even) { grid-column: 1 / -1; }
 }
+@media (max-width: 359.98px) {
+  .nw { white-space: normal; }
+  .page-hero-title .hero-animate { white-space: normal; }
+}
