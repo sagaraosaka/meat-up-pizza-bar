@@ -11,8 +11,12 @@
     // 存在しないURLでは 404.html を返す
     "not_found_handling": "404-page"
   },
-  // *.workers.dev の公開URL。本番切り替え後に false にする
-  "workers_dev": true,
+  // 本番はカスタムドメインで配信。workers.dev は閉じる（重複インデックス防止）
+  "workers_dev": false,
+  // 本番ドメイン。ダッシュボードで追加済みのものを設定ファイルで管理する
+  "routes": [
+    { "pattern": "meatupwakayama.com", "custom_domain": true }
+  ],
   // プレビューURLは使わない
   "preview_urls": false
 }
