@@ -2376,3 +2376,10 @@ h1, h2, h3, h4, .section-lead, .section-subtitle, .reason-title, .scene-title, .
 @media (max-width: 359.98px) {
   .section-title { font-size: 3rem; }
 }
+
+/* ===== スマホのセクション間の余白（2026-12） ===== */
+@media (max-width: 767.98px) {
+  section { padding: 0 0 4rem; scroll-margin-top: 4rem; }
+  section::before { margin-bottom: 3rem; }
+  #pizza .section-inner, #drink .section-inner, #scene .section-inner, #shop-info .section-inner, #access .section-inner, #sns .section-inner, #about .section-inner { padding-top: 0; padding-bottom: 0; }
+}
