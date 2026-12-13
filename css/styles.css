@@ -2359,3 +2359,15 @@ hr {
 }
 
 /* ===== /PC幅の最適化 ===== */
+
+/* ===== 改行の調整（2026-12） ===== */
+body { line-break: strict; word-break: auto-phrase; }
+p, li, dd { text-wrap: pretty; }
+h1, h2, h3, h4, .section-lead, .section-subtitle, .reason-title, .scene-title, .cta-banner-title, .faq-q, .hero-party-banner, .btn-primary, .btn-secondary, .btn-tertiary { text-wrap: balance; }
+.nw { display: inline-block; white-space: nowrap; }
+.link-own-line { display: inline-block; }
+@media (max-width: 767.98px) {
+  .price-badge .price-item { display: block; }
+  .price-badge .price-sep { display: none; }
+  .gallery-grid picture:last-child:nth-child(even) { grid-column: 1 / -1; }
+}
