@@ -1592,6 +1592,9 @@ hr {
   transition: filter 0.4s ease;
 }
 
+/* 縦長写真のかさを見せるため */
+.gallery-img--lamp { object-position: center 30%; }
+
 .gallery-img:hover {
   filter: sepia(0.08) contrast(1.05) saturate(1.0) brightness(0.93);
 }
