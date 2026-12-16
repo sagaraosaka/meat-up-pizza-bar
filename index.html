@@ -401,15 +401,18 @@
         <div class="menu-list">
             <article class="menu-item">
               <figure class="menu-thumb">
+                <!-- sizes の 768px 以上の値：横長の写真は 200×160 の枠に object-fit:cover で高さに合わせて描かれ、描画幅が 240px になるため 240px。縦長のマルゲリータは幅に合わせて 200px -->
                 <picture>
                   <source
-                    srcset="img/pizza-margherita-new-800.webp 800w,
+                    srcset="img/pizza-margherita-new-480.webp 480w,
+                            img/pizza-margherita-new-800.webp 800w,
                             img/pizza-margherita-new-1600.webp 1600w"
                     sizes="(min-width: 768px) 200px, calc(100vw - 32px)"
                     type="image/webp" />
                   <img
                     src="img/pizza-margherita-new-800.jpg"
-                    srcset="img/pizza-margherita-new-800.jpg 800w,
+                    srcset="img/pizza-margherita-new-480.jpg 480w,
+                            img/pizza-margherita-new-800.jpg 800w,
                             img/pizza-margherita-new-1600.jpg 1600w"
                     sizes="(min-width: 768px) 200px, calc(100vw - 32px)"
                     alt="マルゲリータのピザ"
@@ -430,15 +433,17 @@
               <figure class="menu-thumb">
                 <picture>
                   <source
-                    srcset="img/pizza-teriyaki-chicken-800.webp 800w,
+                    srcset="img/pizza-teriyaki-chicken-480.webp 480w,
+                            img/pizza-teriyaki-chicken-800.webp 800w,
                             img/pizza-teriyaki-chicken-1600.webp 1600w"
-                    sizes="(min-width: 768px) 200px, calc(100vw - 32px)"
+                    sizes="(min-width: 768px) 240px, calc(100vw - 32px)"
                     type="image/webp" />
                   <img
                     src="img/pizza-teriyaki-chicken-800.jpg"
-                    srcset="img/pizza-teriyaki-chicken-800.jpg 800w,
+                    srcset="img/pizza-teriyaki-chicken-480.jpg 480w,
+                            img/pizza-teriyaki-chicken-800.jpg 800w,
                             img/pizza-teriyaki-chicken-1600.jpg 1600w"
-                    sizes="(min-width: 768px) 200px, calc(100vw - 32px)"
+                    sizes="(min-width: 768px) 240px, calc(100vw - 32px)"
                     alt="てりやきチキンのピザ"
                     width="1600" height="1066"
                     loading="lazy" decoding="async" />
@@ -457,15 +462,17 @@
               <figure class="menu-thumb">
                 <picture>
                   <source
-                    srcset="img/pizza-quattro-formaggi-800.webp 800w,
+                    srcset="img/pizza-quattro-formaggi-480.webp 480w,
+                            img/pizza-quattro-formaggi-800.webp 800w,
                             img/pizza-quattro-formaggi-1600.webp 1600w"
-                    sizes="(min-width: 768px) 200px, calc(100vw - 32px)"
+                    sizes="(min-width: 768px) 240px, calc(100vw - 32px)"
                     type="image/webp" />
                   <img
                     src="img/pizza-quattro-formaggi-800.jpg"
-                    srcset="img/pizza-quattro-formaggi-800.jpg 800w,
+                    srcset="img/pizza-quattro-formaggi-480.jpg 480w,
+                            img/pizza-quattro-formaggi-800.jpg 800w,
                             img/pizza-quattro-formaggi-1600.jpg 1600w"
-                    sizes="(min-width: 768px) 200px, calc(100vw - 32px)"
+                    sizes="(min-width: 768px) 240px, calc(100vw - 32px)"
                     alt="クアトロフォルマッジのピザ"
                     width="1600" height="1066"
                     loading="lazy" decoding="async" />
