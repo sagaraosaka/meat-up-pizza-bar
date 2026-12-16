@@ -9,7 +9,7 @@ set -eu
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 cd "$ROOT"
 
-ITEMS="index.html party pizza wedding-after-party css js img favicon.ico robots.txt sitemap.xml 404.html _redirects"
+ITEMS="index.html party pizza wedding-after-party css js img fonts favicon.ico robots.txt sitemap.xml 404.html _redirects"
 
 # 先に全て存在するか確認する
 for item in $ITEMS; do
