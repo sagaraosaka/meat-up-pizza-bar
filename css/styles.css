@@ -301,7 +301,6 @@ section::before {
   display: block;
   width: auto;
   height: 34px;
-  border-radius: 6px;
 }
 
 /* ハンバーガーメニュー（モバイル） */
@@ -1056,7 +1055,6 @@ footer {
   display: block;
   width: auto;
   height: 32px;
-  border-radius: 5px;
 }
 
 .footer-copy,
